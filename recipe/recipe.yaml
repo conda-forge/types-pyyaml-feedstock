@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "6.0.12.20261216"
+  version: "6.0.12.20261217"
 
 package:
   name: types-pyyaml
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-pyyaml/types_pyyaml-${{ version }}.tar.gz
-  sha256: 9dc2c77adbb9268dbb62426a930665ac390cddc3d9934eb4a6a36598beb845e6
+  sha256: 34474947c7dde601b2afef65857add97b9abd5a3f22b84b57202aa5449db892f
 
 build:
   number: 0
