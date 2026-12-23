@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/t/types-pyyaml/types_pyyaml-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/t/types-pyyaml/types_pyyaml-${{ version }}.tar.gz
   sha256: f5aaa733554cdeaa0095d8a4681ac931c11b5966a0f97341f99c94e4a6f4e640
 
 build:
