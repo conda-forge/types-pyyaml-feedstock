@@ -16,28 +16,33 @@ build:
   number: 0
   noarch: python
   script:
-    - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation --disable-pip-version-check
+    - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation --disable-pip-version-check --check-build-dependencies
 
 requirements:
   host:
     - pip
     - python ${{ python_min }}.*
-    - setuptools
+    - setuptools >=82.0.1
   run:
     - python >=${{ python_min }}
 
 tests:
   - package_contents:
+      strict: true
       site_packages:
-        - yaml-stubs/__init__.pyi
+        - yaml-stubs/*.pyi
+        - yaml-stubs/{py.typed,METADATA.toml}
+        - types_pyyaml-${{ version }}.dist-info/**
   - python:
       imports: []
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - ${{ python_check_max }}.*
 
 about:
-  homepage: https://github.com/python/typeshed
-  repository: https://github.com/python/typeshed
+  homepage: https://pypi.org/project/types-pyyaml
+  repository: https://github.com/python/typeshed/tree/main/stubs/PyYAML
   summary: Typing stubs for PyYAML
   license: Apache-2.0 AND MIT
   license_file: LICENSE
