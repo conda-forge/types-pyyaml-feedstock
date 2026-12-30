@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "6.0.12.20261229"
+  version: "6.0.12.20261230"
 
 package:
   name: types-pyyaml
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/t/types-pyyaml/types_pyyaml-${{ version }}.tar.gz
-  sha256: 2b66296b12c4d482ef45177a6a3011bc6e2fb75b44cca14e772ceb39a669ffb4
+  sha256: 690937b910b5bf94abf430304c6143fd45d1e8e0a0464b9a3c83f51c8a502dae
 
 build:
   number: 0
